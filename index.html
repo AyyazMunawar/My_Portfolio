@@ -18,7 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<script>document.documentElement.classList.add('js');window.__revealFallback=setTimeout(function(){if(!window.__portfolioReady)document.documentElement.classList.add('reveal-fallback')},3500);</script>
 <link rel="stylesheet" href="style.css">
+<noscript><style>.archive-panel{display:grid!important;grid-template-rows:1fr!important;opacity:1!important}.archive-toggle{display:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#home">Skip to content</a>
@@ -54,7 +56,7 @@
       <span class="line"><span>Ayyaz</span></span>
       <span class="line"><span class="grad-text">Munawar</span></span>
     </h1>
-    <h2 class="hero-role">I build <span class="rotator" id="rotator" aria-live="polite">web apps people actually use</span></h2>
+    <h2 class="hero-role">I build <span class="rotator" id="rotator">web apps people actually use</span></h2>
     <p class="hero-copy reveal">Not another to-do list. I built <strong>GameVault</strong> — my own gaming library with <strong>5,406 games</strong>, Google login, cloud sync across devices and <strong>199 passing tests</strong>. That is the standard I bring to every project.</p>
     <div class="btn-sci reveal">
       <a href="#gamevault" class="btn magnetic">See GameVault <span aria-hidden="true">↓</span></a>
@@ -67,10 +69,10 @@
       </div>
     </div>
     <dl class="hero-stats reveal">
-      <div><dt><span class="odometer" data-count="5406">0</span></dt><dd>games in GameVault</dd></div>
-      <div><dt><span class="odometer" data-count="199">0</span></dt><dd>tests passing</dd></div>
-      <div><dt><span class="odometer" data-count="9">0</span></dt><dd>app pages built</dd></div>
-      <div><dt><span class="odometer" data-count="3">0</span></dt><dd>live projects</dd></div>
+      <div><dt><span class="odometer" data-count="5406">5,406</span></dt><dd>games in GameVault</dd></div>
+      <div><dt><span class="odometer" data-count="199">199</span></dt><dd>tests passing</dd></div>
+      <div><dt><span class="odometer" data-count="9">9</span></dt><dd>app pages built</dd></div>
+      <div><dt><span class="odometer" data-count="4">4</span></dt><dd>live projects</dd></div>
     </dl>
   </div>
   <div class="home-img reveal">
@@ -89,8 +91,8 @@
 <!-- ============ MARQUEE ============ -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Firebase</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i><span>Vite</span><i>✦</i><span>PWA</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Vercel</span><i>✦</i><span>Responsive UI</span><i>✦</i>
-    <span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Firebase</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i><span>Vite</span><i>✦</i><span>PWA</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Vercel</span><i>✦</i><span>Responsive UI</span><i>✦</i>
+    <div class="marquee-group"><span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Firebase</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i><span>Vite</span><i>✦</i><span>PWA</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Vercel</span><i>✦</i><span>Responsive UI</span><i>✦</i></div>
+    <div class="marquee-group" aria-hidden="true"><span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Firebase</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i><span>Vite</span><i>✦</i><span>PWA</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Vercel</span><i>✦</i><span>Responsive UI</span><i>✦</i></div>
   </div>
 </div>
 
@@ -157,24 +159,81 @@
         <div class="mock-display">125.5 × 5<span>627.5</span></div>
         <div class="mock-keys"><i>AC</i><i>÷</i><i>×</i><i>7</i><i>8</i><i>9</i><i>4</i><i>5</i><i>6</i><i class="eq">=</i></div>
       </div>
-      <h4><a href="https://github.com/AyyazMunawar/Calculator" target="_blank" rel="noopener noreferrer">Calculator</a></h4>
+      <h4><a href="https://ayyaz-calculator.vercel.app" target="_blank" rel="noopener noreferrer">Calculator</a></h4>
       <p>Neumorphic calculator with scientific mode, dark mode and history — powered by a hand-written expression parser, not eval(). 14 unit tests.</p>
       <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Parser</li></ul>
       <div class="project-links">
+        <a href="https://ayyaz-calculator.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
         <a href="https://github.com/AyyazMunawar/Calculator" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </article>
     <article class="project-card spot tilt reveal">
-      <div class="project-visual visual-portfolio" aria-hidden="true">
-        <div class="mock-code"><span>const</span> ayyaz = {<br>&nbsp;&nbsp;builds: <em>"real products"</em>,<br>&nbsp;&nbsp;tests: <b>199</b>, ships: <b>true</b><br>}</div>
+      <div class="project-visual visual-quote" aria-hidden="true">
+        <div class="mock-quote">
+          <span class="mock-quote-mark">“</span>
+          <p>Stay hungry, stay foolish.</p>
+          <em>— Steve Jobs</em>
+          <span class="mock-quote-btn">↻ New quote</span>
+        </div>
       </div>
-      <h4><a href="https://github.com/AyyazMunawar/My_Portfolio" target="_blank" rel="noopener noreferrer">This Portfolio</a></h4>
-      <p>The site you are reading: hand-built HTML, CSS and JavaScript with scroll reveals, magnetic buttons, odometer stats and a spotlight hover system.</p>
-      <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Motion</li></ul>
+      <h4><a href="https://github.com/AyyazMunawar/Quote_Generator" target="_blank" rel="noopener noreferrer">Quote Generator</a></h4>
+      <p>Random quotes from the DummyJSON API with an offline fallback, categories, favourites and history saved in localStorage, text-to-speech and a quote of the day.</p>
+      <ul class="project-tags"><li>JavaScript</li><li>Fetch API</li><li>localStorage</li><li>Web Speech</li></ul>
       <div class="project-links">
-        <a href="https://github.com/AyyazMunawar/My_Portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/AyyazMunawar/Quote_Generator" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </article>
+  </div>
+
+  <div class="archive reveal">
+    <button class="archive-toggle" type="button" id="archive-toggle" aria-expanded="false" aria-controls="archive-panel">
+      <span>More projects — view the archive</span>
+      <span class="archive-count">6 learning projects</span>
+      <span class="archive-chevron" aria-hidden="true">▾</span>
+    </button>
+    <div class="archive-panel" id="archive-panel" hidden>
+      <div class="archive-inner">
+        <p class="archive-note">Where I started. These are honest practice projects — small, finished, and kept here because every developer has a first page. The headline work above is what I build now.</p>
+        <div class="archive-grid">
+          <article class="archive-card spot" style="--i:0">
+            <h4>Todo List</h4>
+            <p>Add, complete and delete tasks — DOM manipulation and state in plain JavaScript, no framework.</p>
+            <ul class="project-tags"><li>JavaScript</li><li>DOM</li></ul>
+            <a href="https://github.com/AyyazMunawar/Todo_List" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+          <article class="archive-card spot" style="--i:1">
+            <h4>Image Slider</h4>
+            <p>Auto-playing image carousel with manual controls — timers, transforms and wrap-around indexing.</p>
+            <ul class="project-tags"><li>JavaScript</li><li>CSS</li></ul>
+            <a href="https://github.com/AyyazMunawar/Image_Slider" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+          <article class="archive-card spot" style="--i:2">
+            <h4>Tic Tac Toe</h4>
+            <p>Two-player game with win detection. My first JavaScript project — game logic meets the DOM.</p>
+            <ul class="project-tags"><li>JavaScript</li><li>Game logic</li></ul>
+            <a href="https://github.com/AyyazMunawar/Tic-Tac-Toe-Game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+          <article class="archive-card spot" style="--i:3">
+            <h4>Login Form</h4>
+            <p>Responsive login UI built with Flexbox and Grid. Layout practice, front-end only — no real auth behind it.</p>
+            <ul class="project-tags"><li>HTML</li><li>CSS</li></ul>
+            <a href="https://github.com/AyyazMunawar/Login-Form" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+          <article class="archive-card spot" style="--i:4">
+            <h4>Restaurant Menu</h4>
+            <p>My very first HTML page — semantic tags, page structure and a menu layout in plain HTML and CSS.</p>
+            <ul class="project-tags"><li>HTML</li><li>CSS</li></ul>
+            <a href="https://github.com/AyyazMunawar/restaurant-menu-project" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+          <article class="archive-card spot" style="--i:5">
+            <h4>Ayyaz Mart</h4>
+            <p>My first HTML &amp; CSS project: a small e-commerce page learning structure, spacing and styling.</p>
+            <ul class="project-tags"><li>HTML</li><li>CSS</li></ul>
+            <a href="https://github.com/AyyazMunawar/AyyazMart-First-Project-HTML-CSS-" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -188,7 +247,7 @@
   <div class="about-grid">
     <div class="about-story spot reveal">
       <h4>The honest version</h4>
-      <p>I started with plain HTML and CSS pages — a mart, a login form, small games. They taught me layout, but they were practice, and I treat them that way: they live on GitHub, not in this portfolio.</p>
+      <p>I started with plain HTML and CSS pages — a mart, a login form, small games. They taught me layout, but they were practice, and I treat them that way: they sit in the archive above and on GitHub, not as headline projects.</p>
       <p>GameVault changed how I work. Real users (starting with me) meant real problems: login, sync conflicts, backups, empty states, mobile layouts, tests. Solving those is what turned "I can make a page" into "I can build a product".</p>
       <p>Now I focus on the front end done properly — React and TypeScript, Firebase backends, and interfaces that feel alive without getting in the way.</p>
       <div class="cta-row">
@@ -293,7 +352,7 @@
       <h4>Live projects</h4>
       <a href="https://gamevault-liard.vercel.app" target="_blank" rel="noopener noreferrer">GameVault ↗</a>
       <a href="https://ayyaz-currency-converter.vercel.app" target="_blank" rel="noopener noreferrer">Currency Converter ↗</a>
-      <a href="https://github.com/AyyazMunawar/Calculator" target="_blank" rel="noopener noreferrer">Calculator ↗</a>
+      <a href="https://ayyaz-calculator.vercel.app" target="_blank" rel="noopener noreferrer">Calculator ↗</a>
     </div>
   </div>
   <p class="footer-bottom">© <span id="year">2026</span> Ayyaz Munawar · Designed &amp; built by hand — no template.</p>
@@ -305,197 +364,326 @@
 <script>
 (function(){
 "use strict";
-const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const finePointer = window.matchMedia('(pointer: fine)').matches;
-document.getElementById('year').textContent = new Date().getFullYear();
+/* Every feature runs in its own safe() block: if one ever throws,
+   the rest of the page (especially scroll-reveal) keeps working. */
+const reducedMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+const finePointer = window.matchMedia('(pointer: fine) and (hover: hover)').matches;
+const $ = (s,c)=> (c||document).querySelector(s);
+const $$ = (s,c)=> Array.prototype.slice.call((c||document).querySelectorAll(s));
+function safe(name, fn){ try{ fn(); }catch(e){ if(window.console) console.warn('[portfolio]', name, e); } }
+
+safe('year', ()=>{ $('#year').textContent = new Date().getFullYear(); });
 
 /* Toast */
-const toast = document.getElementById('toast');
-const toastText = document.getElementById('toast-text');
-let toastTimer;
-function showToast(msg){
-  toastText.textContent = msg;
-  toast.classList.remove('show'); void toast.offsetWidth;
-  toast.classList.add('show');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(()=>toast.classList.remove('show'), 2600);
-}
+let showToast = function(){};
+safe('toast', ()=>{
+  const toast = $('#toast'), toastText = $('#toast-text');
+  let timer;
+  showToast = function(msg){
+    toastText.textContent = msg;
+    toast.classList.remove('show'); void toast.offsetWidth;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(()=>toast.classList.remove('show'), 2600);
+  };
+});
 
 /* Nav: mobile menu */
-const navToggle = document.querySelector('.nav-toggle');
-const navMenu = document.getElementById('nav-menu');
-function setMenu(open){
-  navMenu.classList.toggle('open', open);
-  navToggle.setAttribute('aria-expanded', String(open));
-  navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  navToggle.querySelector('span').textContent = open ? '✕' : '☰';
-}
-navToggle.addEventListener('click', ()=>setMenu(!navMenu.classList.contains('open')));
-document.querySelector('.navbar').addEventListener('click', e=>{ if(e.target.closest('a')) setMenu(false); });
-document.addEventListener('click', e=>{
-  if(navMenu.classList.contains('open') && !e.target.closest('.navbar')) setMenu(false);
-});
-document.addEventListener('keydown', e=>{
-  if(e.key === 'Escape' && navMenu.classList.contains('open')){ setMenu(false); navToggle.focus(); }
+safe('nav-menu', ()=>{
+  const toggle = $('.nav-toggle'), menu = $('#nav-menu');
+  function setMenu(open){
+    menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    toggle.querySelector('span').textContent = open ? '✕' : '☰';
+  }
+  toggle.addEventListener('click', ()=>setMenu(!menu.classList.contains('open')));
+  $('.navbar').addEventListener('click', e=>{ if(e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', e=>{
+    if(menu.classList.contains('open') && !e.target.closest('.navbar')) setMenu(false);
+  });
+  document.addEventListener('keydown', e=>{
+    if(e.key === 'Escape' && menu.classList.contains('open')){ setMenu(false); toggle.focus(); }
+  });
 });
 
-/* Nav pill glide + active section */
-const navItems = [...document.querySelectorAll('#nav-menu li')];
-const pill = document.querySelector('.nav-pill');
-function movePill(){
-  const active = navMenu.querySelector('li.active a');
-  if(!active || window.innerWidth <= 820){ pill.style.opacity = '0'; return; }
-  pill.style.opacity = '1';
-  const menuRect = navMenu.getBoundingClientRect();
-  const rect = active.getBoundingClientRect();
-  pill.style.width = rect.width + 'px';
-  pill.style.transform = 'translateX(' + (rect.left - menuRect.left) + 'px)';
-}
-function setActive(id){
-  navItems.forEach(li=>{
-    const link = li.querySelector('a');
-    const current = link.getAttribute('href') === '#' + id;
-    li.classList.toggle('active', current);
-    if(current) link.setAttribute('aria-current','true'); else link.removeAttribute('aria-current');
-  });
-  movePill();
-}
-const sectionObserver = new IntersectionObserver(entries=>{
-  entries.forEach(en=>{ if(en.isIntersecting) setActive(en.target.id); });
-},{rootMargin:'-38% 0px -55% 0px'});
-document.querySelectorAll('section[id]').forEach(s=>sectionObserver.observe(s));
-window.addEventListener('resize', movePill);
-window.addEventListener('load', movePill);
-movePill();
+/* Nav pill glide + active section.
+   Sections without a nav item (Process) keep the previous item lit
+   instead of making the pill vanish. */
+safe('nav-pill', ()=>{
+  const menu = $('#nav-menu'), pill = $('.nav-pill');
+  const items = $$('#nav-menu li');
+  const navIds = items.map(li=>li.querySelector('a').getAttribute('href').slice(1));
+  let currentId = 'home';
+  function movePill(instant){
+    const active = menu.querySelector('li.active a');
+    if(!active || window.innerWidth <= 820){ pill.style.opacity = '0'; return; }
+    if(instant) pill.classList.add('no-anim');
+    const menuRect = menu.getBoundingClientRect(), rect = active.getBoundingClientRect();
+    pill.style.width = rect.width + 'px';
+    pill.style.transform = 'translateX(' + (rect.left - menuRect.left) + 'px)';
+    pill.style.opacity = '1';
+    if(instant) requestAnimationFrame(()=>requestAnimationFrame(()=>pill.classList.remove('no-anim')));
+  }
+  function setActive(id){
+    if(navIds.indexOf(id) === -1 || id === currentId) return;
+    currentId = id;
+    items.forEach(li=>{
+      const link = li.querySelector('a');
+      const isCurrent = link.getAttribute('href') === '#' + id;
+      li.classList.toggle('active', isCurrent);
+      if(isCurrent) link.setAttribute('aria-current','true'); else link.removeAttribute('aria-current');
+    });
+    movePill(false);
+  }
+  window.__setActiveNav = setActive;
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{ if(en.isIntersecting) setActive(en.target.id); });
+    },{rootMargin:'-38% 0px -55% 0px'});
+    $$('section[id]').forEach(s=>io.observe(s));
+  }
+  movePill(true); /* first placement snaps — no glide-in from the corner */
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(()=>movePill(true));
+  window.addEventListener('load', ()=>movePill(true));
+  let resizeTimer;
+  window.addEventListener('resize', ()=>{ movePill(true); clearTimeout(resizeTimer); resizeTimer = setTimeout(()=>movePill(true), 200); });
+});
 
 /* Progress bar + back to top + nav shadow */
-const fill = document.getElementById('progress-fill');
-const backTop = document.getElementById('back-top');
-const navbar = document.getElementById('navbar');
-let ticking = false;
-function onScroll(){
-  const max = document.documentElement.scrollHeight - window.innerHeight;
-  fill.style.transform = 'scaleX(' + (max > 0 ? window.scrollY / max : 0) + ')';
-  backTop.classList.toggle('show', window.scrollY > 600);
-  navbar.classList.toggle('scrolled', window.scrollY > 24);
-  if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) setActive('contact');
-  ticking = false;
-}
-window.addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
-onScroll();
-backTop.addEventListener('click', ()=>window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}));
-
-/* Scroll reveal stagger */
-const revealObserver = new IntersectionObserver(entries=>{
-  entries.forEach(en=>{
-    if(en.isIntersecting){ en.target.classList.add('in'); revealObserver.unobserve(en.target); }
-  });
-},{threshold:0.12, rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.reveal').forEach((el,i)=>{
-  el.style.transitionDelay = (i % 4) * 70 + 'ms';
-  revealObserver.observe(el);
+safe('scroll-ui', ()=>{
+  const fill = $('#progress-fill'), backTop = $('#back-top'), navbar = $('#navbar');
+  let ticking = false;
+  function onScroll(){
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    fill.style.transform = 'scaleX(' + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ')';
+    backTop.classList.toggle('show', window.scrollY > 600);
+    navbar.classList.toggle('scrolled', window.scrollY > 24);
+    if(max > 0 && window.scrollY >= max - 4 && window.__setActiveNav) window.__setActiveNav('contact');
+    ticking = false;
+  }
+  window.addEventListener('scroll', ()=>{ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  backTop.addEventListener('click', ()=>window.scrollTo({top:0, behavior: reducedMQ.matches ? 'auto' : 'smooth'}));
 });
 
-/* Odometer stats */
-function animateCount(el){
-  const target = +el.dataset.count;
-  if(reduced){ el.textContent = target.toLocaleString('en-US'); return; }
-  const start = performance.now(), dur = 1600;
-  (function frame(now){
-    const p = Math.min((now - start) / dur, 1);
-    const eased = 1 - Math.pow(1 - p, 3);
-    el.textContent = Math.round(target * eased).toLocaleString('en-US');
-    if(p < 1) requestAnimationFrame(frame);
-  })(start);
-}
-const countObserver = new IntersectionObserver(entries=>{
-  entries.forEach(en=>{
-    if(en.isIntersecting){ animateCount(en.target); countObserver.unobserve(en.target); }
+/* Scroll reveal.
+   Hidden state only exists when JS is running (html.js in CSS), the
+   stagger delay is removed when the reveal finishes so hover/tilt
+   transforms never inherit it, and a head-script timer forces
+   everything visible if this script ever fails to run. */
+safe('reveal', ()=>{
+  const els = $$('.reveal');
+  /* stagger by position among reveal siblings in the same parent */
+  const seen = new Map();
+  els.forEach(el=>{
+    const parent = el.parentElement;
+    const idx = seen.get(parent) || 0;
+    seen.set(parent, idx + 1);
+    el.style.transitionDelay = (Math.min(idx, 3) * 70) + 'ms';
   });
-},{threshold:0.5});
-document.querySelectorAll('.odometer').forEach(el=>countObserver.observe(el));
+  function finish(el){
+    el.classList.remove('reveal','in');
+    el.style.transitionDelay = '';
+  }
+  function reveal(el){
+    if(el.dataset.revealed) return;
+    el.dataset.revealed = '1';
+    const delay = parseFloat(el.style.transitionDelay) || 0;
+    el.classList.add('in');
+    setTimeout(()=>finish(el), reducedMQ.matches ? 60 : delay + 850);
+  }
+  if(reducedMQ.matches || !('IntersectionObserver' in window)){
+    els.forEach(reveal);
+  } else {
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{
+        if(en.isIntersecting){ reveal(en.target); io.unobserve(en.target); }
+        else if(en.boundingClientRect.bottom < 0){ reveal(en.target); io.unobserve(en.target); }
+      });
+    },{threshold:0, rootMargin:'0px 0px -10% 0px'});
+    els.forEach(el=>io.observe(el));
+    /* Fast scroll / anchor jumps can carry an element past the
+       viewport between IO samples; this cheap check catches those. */
+    let pending = els.slice(), ticking = false;
+    function checkPending(){
+      ticking = false;
+      pending = pending.filter(el=>!el.dataset.revealed);
+      if(!pending.length){ window.removeEventListener('scroll', onScrollCheck); return; }
+      pending.forEach(el=>{
+        if(el.getBoundingClientRect().top < window.innerHeight * 0.92) reveal(el);
+      });
+    }
+    function onScrollCheck(){
+      if(!ticking){ ticking = true; requestAnimationFrame(checkPending); }
+    }
+    window.addEventListener('scroll', onScrollCheck, {passive:true});
+  }
+  window.__portfolioReady = true;
+  if(window.__revealFallback) clearTimeout(window.__revealFallback);
+});
 
-/* Rotating role words */
-const phrases = ['web apps people actually use','React + TypeScript products','interfaces that feel alive','tools I use every day'];
-const rotator = document.getElementById('rotator');
-if(!reduced && rotator){
-  let idx = 0;
+/* Odometer stats — HTML already holds the final numbers, so no-JS
+   and reduced-motion visitors see the truth, not zeros. */
+safe('odometer', ()=>{
+  if(reducedMQ.matches || !('IntersectionObserver' in window)) return;
+  function animateCount(el){
+    const target = +el.dataset.count, dur = 1600, start = performance.now();
+    el.textContent = '0';
+    (function frame(now){
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('en-US');
+      if(p < 1) requestAnimationFrame(frame);
+    })(start);
+  }
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){ animateCount(en.target); io.unobserve(en.target); }
+    });
+  },{threshold:0.4});
+  /* reset now (below-fold stats included) so entering stats count up
+     from zero instead of flashing the final number first */
+  $$('.odometer').forEach(el=>{ el.textContent = '0'; io.observe(el); });
+});
+
+/* Rotating role words — pauses off-screen and in hidden tabs */
+safe('rotator', ()=>{
+  const rotator = $('#rotator');
+  if(!rotator || reducedMQ.matches) return;
+  const phrases = ['web apps people actually use','React + TypeScript products','interfaces that feel alive','tools I use every day'];
+  let idx = 0, heroVisible = true, swapping = false;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(en=>{ heroVisible = en[0].isIntersecting; },{threshold:0.05})
+      .observe($('#home'));
+  }
   setInterval(()=>{
+    if(document.hidden || !heroVisible || swapping) return;
+    swapping = true;
     rotator.classList.add('swap');
     setTimeout(()=>{
       idx = (idx + 1) % phrases.length;
       rotator.textContent = phrases[idx];
       rotator.classList.remove('swap');
-    }, 320);
-  }, 3000);
-}
+      swapping = false;
+    }, 300);
+  }, 3200);
+});
 
-/* Cursor glow + spotlight cards + tilt + magnetic (fine pointers only) */
-if(finePointer && !reduced){
-  const glow = document.querySelector('.cursor-glow');
+/* Archive expand / collapse */
+safe('archive', ()=>{
+  const toggle = $('#archive-toggle'), panel = $('#archive-panel');
+  if(!toggle || !panel) return;
+  const label = toggle.querySelector('span');
+  let closeTimer;
+  toggle.addEventListener('click', ()=>{
+    const open = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Hide the archive' : 'More projects — view the archive';
+    clearTimeout(closeTimer);
+    if(open){
+      panel.hidden = false;
+      requestAnimationFrame(()=>requestAnimationFrame(()=>panel.classList.add('open')));
+    } else {
+      panel.classList.remove('open');
+      if(reducedMQ.matches) panel.hidden = true;
+      else closeTimer = setTimeout(()=>{ panel.hidden = true; }, 520);
+    }
+  });
+});
+
+/* Cursor glow + spotlight + tilt + magnetic (fine pointers only).
+   While the pointer is moving, transitions shorten so the element
+   tracks the hand; on leave, the base transition glides it home. */
+safe('pointer-fx', ()=>{
+  if(!finePointer || reducedMQ.matches) return;
+  const glow = $('.cursor-glow');
+  let glowTicking = false, lastX = -600, lastY = -600;
   window.addEventListener('pointermove', e=>{
-    glow.style.transform = 'translate(' + (e.clientX - 260) + 'px,' + (e.clientY - 260) + 'px)';
+    lastX = e.clientX; lastY = e.clientY;
+    if(!glowTicking){
+      glowTicking = true;
+      requestAnimationFrame(()=>{
+        glow.classList.add('on');
+        glow.style.transform = 'translate(' + (lastX - 260) + 'px,' + (lastY - 260) + 'px)';
+        glowTicking = false;
+      });
+    }
   }, {passive:true});
-  document.querySelectorAll('.spot').forEach(card=>{
+  $$('.spot').forEach(card=>{
     card.addEventListener('pointermove', e=>{
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
       card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-    });
+    }, {passive:true});
   });
-  document.querySelectorAll('.tilt').forEach(card=>{
+  $$('.tilt').forEach(card=>{
     card.addEventListener('pointermove', e=>{
       const r = card.getBoundingClientRect();
       const rx = ((e.clientY - r.top) / r.height - .5) * -5;
       const ry = ((e.clientX - r.left) / r.width - .5) * 7;
+      card.classList.add('is-tilting');
       card.style.transform = 'perspective(900px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-4px)';
+    }, {passive:true});
+    card.addEventListener('pointerleave', ()=>{
+      card.classList.remove('is-tilting');
+      card.style.transform = '';
     });
-    card.addEventListener('pointerleave', ()=>{ card.style.transform = ''; });
   });
-  document.querySelectorAll('.magnetic').forEach(btn=>{
+  $$('.magnetic').forEach(btn=>{
     btn.addEventListener('pointermove', e=>{
       const r = btn.getBoundingClientRect();
+      btn.classList.add('is-moving');
       btn.style.transform = 'translate(' + (e.clientX - r.left - r.width/2) * .18 + 'px,' + (e.clientY - r.top - r.height/2) * .28 + 'px)';
+    }, {passive:true});
+    btn.addEventListener('pointerleave', ()=>{
+      btn.classList.remove('is-moving');
+      btn.style.transform = '';
     });
-    btn.addEventListener('pointerleave', ()=>{ btn.style.transform = ''; });
   });
-}
+});
 
 /* Copy email */
-const copyBtn = document.getElementById('copy-email');
-if(copyBtn){
-  copyBtn.addEventListener('click', async ()=>{
+safe('copy-email', ()=>{
+  const btn = $('#copy-email');
+  if(!btn) return;
+  btn.addEventListener('click', async ()=>{
     const email = 'mianayyaz28@gmail.com';
-    try{ await navigator.clipboard.writeText(email); showToast('Email copied: ' + email); }
+    try{ await navigator.clipboard.writeText(email); }
     catch(_){
       const ta = document.createElement('textarea');
       ta.value = email; document.body.appendChild(ta); ta.select();
-      document.execCommand('copy'); ta.remove();
-      showToast('Email copied: ' + email);
+      try{ document.execCommand('copy'); }catch(__){}
+      ta.remove();
     }
+    showToast('Email copied: ' + email);
   });
-}
+});
 
 /* Contact form -> mailto, shake on error */
-const form = document.getElementById('contact-form');
-form.addEventListener('submit', e=>{
-  e.preventDefault();
-  const name = document.getElementById('cf-name').value.trim();
-  const email = document.getElementById('cf-email').value.trim();
-  const message = document.getElementById('cf-message').value.trim();
-  const error = document.getElementById('cf-error');
-  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  if(!name || !emailOk || !message){
-    error.textContent = !name ? 'Please enter your name.' : (!emailOk ? 'Please enter a valid email address.' : 'Please write a message.');
-    error.hidden = false;
-    form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake');
-    return;
-  }
-  error.hidden = true;
-  showToast('Opening your email app…');
-  const subject = encodeURIComponent('Portfolio message from ' + name);
-  const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
-  window.location.href = 'mailto:mianayyaz28@gmail.com?subject=' + subject + '&body=' + body;
+safe('contact-form', ()=>{
+  const form = $('#contact-form');
+  form.addEventListener('animationend', ()=>form.classList.remove('shake'));
+  form.addEventListener('submit', e=>{
+    e.preventDefault();
+    const name = $('#cf-name').value.trim();
+    const email = $('#cf-email').value.trim();
+    const message = $('#cf-message').value.trim();
+    const error = $('#cf-error');
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name || !emailOk || !message){
+      error.textContent = !name ? 'Please enter your name.' : (!emailOk ? 'Please enter a valid email address.' : 'Please write a message.');
+      error.hidden = false;
+      form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake');
+      return;
+    }
+    error.hidden = true;
+    showToast('Opening your email app…');
+    const subject = encodeURIComponent('Portfolio message from ' + name);
+    const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+    window.location.href = 'mailto:mianayyaz28@gmail.com?subject=' + subject + '&body=' + body;
+  });
 });
 })();
 </script>
