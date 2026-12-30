@@ -1,66 +1,32 @@
-# My Portfolio
+# Ayyaz Munawar — Portfolio
 
-My personal portfolio website — a single-page site introducing me, my services, and my projects, built with HTML and CSS. I'm a BSIT student at Superior University, Pakistan, learning web development, and this site is where I showcase the projects I build while learning.
+My personal portfolio, hand-built with plain HTML, CSS and JavaScript — no template, no framework.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Live:** https://ayyaz-portfolio-kappa.vercel.app
 
-**Live Demo:** https://ayyaz-portfolio-kappa.vercel.app
+## What's inside
 
-## Screenshot
+- **GameVault featured showcase** — my gaming library product (5,406 games, Firebase login + cloud sync, 199 tests) with real screenshots
+- **Hero** with odometer stats, rotating role text and my signature slow-spinning photo ring
+- **Micro-interactions** — magnetic buttons, pill-glide navigation, spotlight cards, subtle 3D tilt, scroll-reveal stagger, skills marquee, cursor glow, copy-email toast with checkmark draw
+- **Honest story** — learning timeline, process, and skills linked to where each was actually used
+- **Contact form** that opens your email app with the message ready
 
-![Live demo screenshot](https://image.thum.io/get/width/1200/https://ayyaz-portfolio-kappa.vercel.app/)
+## Tech
 
-## Features
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-- Single-page layout with Home, About, Services, Projects, and Contact sections
-- Hero section with photo, name, and role
-- About section describing who I am and what I'm learning
-- Services cards for the kind of front-end work I practice
-- Projects section showcasing my practice projects
-- Contact section to get in touch
-- Sticky navigation with smooth in-page links
+- Typography: Space Grotesk (display) + Inter (body)
+- Identity: dark navy with amber + sky accents
+- Responsive, keyboard-friendly, `prefers-reduced-motion` respected
+- Deployed on Vercel
 
-## Tech Stack
+## Run locally
 
-- HTML5
-- CSS3
+Open `index.html` in a browser. That's it — no build step.
 
-## How to Run
+## What I learned
 
-```bash
-git clone https://github.com/AyyazMunawar/My_Portfolio.git
-cd My_Portfolio
-```
-
-Then open `index.html` in your browser. No build step or server needed.
-
-## Project Structure
-
-```
-My_Portfolio/
-├── index.html   # All sections: home, about, services, projects, contact
-├── style.css    # All styling
-└── My.png       # Profile photo
-```
-
-## What I Learned
-
-- Planning and building a complete multi-section page from scratch
-- Card-based layouts and consistent spacing/typography with plain CSS
-- Presenting my own work: writing about projects honestly as a learner
-
-## Future Improvements
-
-- Link each project card to its live demo and GitHub repo
-- Add a skills section with the tools I'm currently learning
-- Mobile hamburger menu and scroll animations
-
-## Author
-
-**Ayyaz Munawar** — BSIT student learning web development
-GitHub: [@AyyazMunawar](https://github.com/AyyazMunawar)
-
-## License
-
-This project is open source and available under the [MIT License](https://opensource.org/licenses/MIT).
+Motion is a system, not decoration: every animation here (reveal, tilt, magnetic pull, odometer) shares the same easing language, and all of it switches off cleanly for reduced-motion users. Filling a page with real numbers and a real story beats any amount of generic sections.
