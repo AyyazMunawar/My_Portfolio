@@ -250,14 +250,14 @@ body::after{
     border-radius: 50%;
     pointer-events: none;
     will-change: transform;
-    animation: rotate-border 10s linear infinite;
+    /* Slow, elegant spin: one full turn every 18 seconds */
+    animation: rotate-border 18s linear infinite;
 }
 .home-img .img-box::before{
     background: conic-gradient(from 0deg, transparent 0deg, transparent 255deg, var(--accent) 345deg, transparent 360deg);
 }
 .home-img .img-box::after{
     background: conic-gradient(from 180deg, transparent 0deg, transparent 255deg, var(--accent-2) 345deg, transparent 360deg);
-    animation-direction: reverse;
 }
 .home-img .img-box .img-item{
     position: relative;
@@ -581,3 +581,54 @@ button:focus-visible{
     vertical-align: middle;
 }
 .contact-card a{ padding: 8px 0; display: inline-block; }
+
+/* Project cards: links + tech tags (same card design) */
+.project-card{
+    display: flex;
+    flex-direction: column;
+}
+.project-card h4 a{
+    color: inherit;
+    text-decoration: none;
+}
+.project-card h4 a:hover{
+    color: var(--accent);
+}
+.project-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 16px 0 18px;
+}
+.project-tags li{
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(100, 210, 255, 0.1);
+    border: 1px solid rgba(100, 210, 255, 0.22);
+    color: var(--accent-2);
+    font-size: 13px;
+    font-weight: 500;
+}
+.project-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: auto;
+}
+.project-links a{
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    padding: 6px 0;
+}
+.project-links a:hover{
+    text-decoration: underline;
+}
+@media (prefers-reduced-motion: reduce){
+    .home-img .img-box::before,
+    .home-img .img-box::after{
+        animation: none !important;
+    }
+}
