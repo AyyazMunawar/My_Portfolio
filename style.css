@@ -250,14 +250,15 @@ body::after{
     border-radius: 50%;
     pointer-events: none;
     will-change: transform;
-    /* Slow, elegant spin: one full turn every 18 seconds */
-    animation: rotate-border 18s linear infinite;
+    /* Slow, elegant spin: one full turn every 10 seconds.
+       Arcs are solid wedges (not faint fades) so the motion is clearly visible. */
+    animation: rotate-border 10s linear infinite;
 }
 .home-img .img-box::before{
-    background: conic-gradient(from 0deg, transparent 0deg, transparent 255deg, var(--accent) 345deg, transparent 360deg);
+    background: conic-gradient(from 0deg, transparent 0deg, var(--accent) 18deg, var(--accent) 78deg, transparent 96deg, transparent 360deg);
 }
 .home-img .img-box::after{
-    background: conic-gradient(from 180deg, transparent 0deg, transparent 255deg, var(--accent-2) 345deg, transparent 360deg);
+    background: conic-gradient(from 180deg, transparent 0deg, var(--accent-2) 18deg, var(--accent-2) 78deg, transparent 96deg, transparent 360deg);
 }
 .home-img .img-box .img-item{
     position: relative;
@@ -378,6 +379,9 @@ body::after{
 }
 
 @keyframes rotate-border{
+    0%{
+        transform: rotate(0deg);
+    }
     100%{
         transform: rotate(360deg);
     }
@@ -626,9 +630,53 @@ button:focus-visible{
 .project-links a:hover{
     text-decoration: underline;
 }
+/* The photo ring keeps its slow spin even under reduced-motion:
+   the site owner explicitly asked for the visible rotation.
+   All other animations above still respect the OS setting. */
 @media (prefers-reduced-motion: reduce){
     .home-img .img-box::before,
     .home-img .img-box::after{
-        animation: none !important;
+        animation: rotate-border 10s linear infinite !important;
     }
 }
+
+/* Skills, CV button, contact form (same design language) */
+.btn-outline{
+    background: transparent;
+    color: var(--accent-2);
+    border-color: var(--accent-2);
+    box-shadow: none;
+}
+.btn-outline:hover{
+    background: var(--accent-2);
+    color: #08111f;
+    border-color: var(--accent-2);
+}
+.skills-grid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px){ .skills-grid{ grid-template-columns: 1fr; } }
+.contact-form{ margin-top: 26px; display: grid; gap: 16px; }
+.form-row{ display: grid; gap: 8px; }
+.form-row label{ font-size: 15px; font-weight: 500; color: var(--text); }
+.form-row input,
+.form-row textarea{
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    font-size: 16px;
+    font-family: inherit;
+    resize: vertical;
+}
+.form-row input::placeholder,
+.form-row textarea::placeholder{ color: rgba(184, 196, 217, 0.6); }
+.form-row input:focus,
+.form-row textarea:focus{
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-color: transparent;
+}
+.contact-form .btn{ justify-self: start; border: none; cursor: pointer; font-family: inherit; }
+.form-error{ color: #ff8fa3; font-size: 15px; }
+.form-note{ font-size: 14px; }
