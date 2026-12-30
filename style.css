@@ -103,7 +103,7 @@ img{max-width:100%;display:block}
 .hero-role{font-size:clamp(21px,3vw,30px);font-weight:600;margin:24px 0 16px;color:var(--text)}
 .rotator{color:var(--accent-2);display:inline-block;transition:opacity .3s,transform .3s}
 .rotator.swap{opacity:0;transform:translateY(10px)}
-@media(max-width:640px){.hero-role{min-height:2.6em}}
+@media(max-width:640px){.hero-role{min-height:3.2em}}
 .hero-copy{font-size:17.5px;color:var(--muted);max-width:580px}
 .hero-copy strong{color:var(--text)}
 .btn-sci{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:32px}
