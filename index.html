@@ -3,14 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Ayyaz Munawar — Web Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Ayyaz Munawar, a front-end web developer building responsive, modern websites with HTML, CSS and JavaScript.">
+    <meta name="theme-color" content="#08111f">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ayyaz Munawar — Web Developer Portfolio">
+    <meta property="og:description" content="Front-end web developer building responsive, modern websites with HTML, CSS and JavaScript.">
+    <meta property="og:url" content="https://ayyaz-portfolio-kappa.vercel.app/">
+    <meta property="og:image" content="https://ayyaz-portfolio-kappa.vercel.app/My.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav class="navbar">
         <a href="#home" class="logo">My Portfolio</a>
-        <ul>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span aria-hidden="true">☰</span></button>
+        <ul id="nav-menu">
             <li class="active"><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
@@ -29,7 +39,7 @@
         <div class="bar" style="--i:2"></div>
         <div class="bar" style="--i:1"></div>
     </div>
-    <section class="home">
+    <section class="home" id="home">
         <div class="home-info">
             <h1>Ayyaz Munawar</h1>
             <h2>Web Developer</h2>
@@ -48,7 +58,7 @@
         <div class="home-img">
             <div class="img-box">
                 <div class="img-item">
-                    <img src="My.png" alt="Ayyaz Munawar">
+                    <img src="My.jpg" alt="Portrait of Ayyaz Munawar" width="560" height="846" fetchpriority="high">
                 </div>
             </div>
         </div>
@@ -80,7 +90,7 @@
             </article>
             <article class="section-card">
                 <h4>Responsive Layouts</h4>
-                <p>Every website is optimized for desktops, tablets, and mobile devices to ensure a smooth experience across all screen sizes..</p>
+                <p>Every website is optimized for desktops, tablets, and mobile devices to ensure a smooth experience across all screen sizes.</p>
             </article>
         </div>
     </section>
@@ -112,13 +122,42 @@
             <h3>Get In Touch</h3>
         </div>
         <div class="section-card section-card-wide contact-card">
-            <p>Email: mianayyaz28@gmail.com</p>
-            <p>Phone: +92 3020101089</p>
+            <p>Email: <a href="mailto:mianayyaz28@gmail.com">mianayyaz28@gmail.com</a></p>
+            <p>Phone: <a href="tel:+923020101089">+92 3020101089</a></p>
         </div>
     </section>
 
     <footer class="footer">
-        <p>Made by Ayyaz Munawar ♥</p>
+        <p>© <span id="year">2026</span> Ayyaz Munawar · Made by Ayyaz Munawar ♥</p>
     </footer>
+<script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        navToggle.addEventListener('click', () => {
+            const open = navMenu.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', open);
+            navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            navToggle.querySelector('span').textContent = open ? '✕' : '☰';
+        });
+        navMenu.addEventListener('click', (e) => {
+            if (e.target.closest('a')) {
+                navMenu.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navToggle.setAttribute('aria-label', 'Open menu');
+                navToggle.querySelector('span').textContent = '☰';
+            }
+        });
+        const sections = document.querySelectorAll('section[id]');
+        const navItems = document.querySelectorAll('.navbar ul li');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    navItems.forEach((li) => li.classList.toggle('active', li.querySelector('a').getAttribute('href') === '#' + entry.target.id));
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        sections.forEach((section) => observer.observe(section));
+    </script>
 </body>
 </html>
