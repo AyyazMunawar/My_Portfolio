@@ -6,7 +6,7 @@ My personal portfolio, hand-built with plain HTML, CSS and JavaScript — no tem
 
 ## What's inside
 
-- **GameVault featured showcase** — my gaming library product (5,406 games, Firebase login + cloud sync, 199 tests) with real screenshots
+- **GameVault featured showcase** — my gaming library product (5,435 games, Firebase login + cloud sync, 199 tests) with real screenshots
 - **Hero** with odometer stats, rotating role text and my signature slow-spinning photo ring
 - **Micro-interactions** — magnetic buttons, pill-glide navigation, spotlight cards, subtle 3D tilt, scroll-reveal stagger, skills marquee, cursor glow, copy-email toast with checkmark draw
 - **Project cards** — Currency Converter and Calculator (both live), Quote Generator (DummyJSON API + offline fallback), plus a collapsible archive of my six early learning projects
